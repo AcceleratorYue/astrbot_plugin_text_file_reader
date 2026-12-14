@@ -6,7 +6,7 @@ rem ============================================================
 rem  文本文件读取插件 · 本机一键安装脚本
 rem
 rem  用法：
-rem    install.bat "<AstrBot根目录>"      （AstrBot 根目录，含 data\plugins 的那层）
+rem    install.bat "D:\QQbot\astrbot"      （AstrBot 根目录，含 data\plugins 的那层）
 rem    或先设置环境变量 ASTRBOT_ROOT
 rem  目标目录：<AstrBot根目录>\data\plugins\astrbot_plugin_text_file_reader
 rem
@@ -18,7 +18,7 @@ set "ROOT=%~1"
 if "%ROOT%"=="" set "ROOT=%ASTRBOT_ROOT%"
 if "%ROOT%"=="" (
     echo 请指定 AstrBot 根目录（包含 data\plugins 的那一层目录）。
-    set /p ROOT=请输入路径，例如 D:\AstrBot：
+    set /p ROOT=请输入路径，例如 D:\QQbot\astrbot：
 )
 if "%ROOT%"=="" (
     echo [x] 未提供路径，已退出。
